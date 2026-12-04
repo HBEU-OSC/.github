@@ -53,7 +53,7 @@
 
 | 项目 | 简介 | 在线访问 | 状态 |
 | :--- | :--- | :--- | :--- |
-| [HBEU-OSC-CTF](https://github.com/qiuxingya/HBEU-OSC-CTF) | 面向社团成员与网安新手的开源 CTF 学习与实战教程站 | [在线阅读](https://qiuxingya.github.io/HBEU-OSC-CTF/) | 🟢 持续维护中 |
+| [HBEU-OSC-CTF](https://github.com/qiuxingya/HBEU-OSC-CTF) | 面向社团成员与网安新手的开源 CTF 学习与实战教程站 | [在线阅读](https://hbeu-osc.github.io/HBEU-OSC-CTF/) | 🟢 持续维护中 |
 
 ### 🛡️ HBEU-OSC-CTF 网络安全学习站
 
