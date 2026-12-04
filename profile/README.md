@@ -49,6 +49,35 @@
 | 技术负责人 | [@dff-ice](https://github.com/dff-ice) |
 | 社区运营 | [@Www123-a](https://github.com/Www123-a) |
 
+## 项目展示
+
+| 项目 | 简介 | 在线访问 | 状态 |
+| :--- | :--- | :--- | :--- |
+| [HBEU-OSC-CTF](https://github.com/qiuxingya/HBEU-OSC-CTF) | 面向社团成员与网安新手的开源 CTF 学习与实战教程站 | [在线阅读](https://qiuxingya.github.io/HBEU-OSC-CTF/) | 🟢 持续维护中 |
+
+### 🛡️ HBEU-OSC-CTF 网络安全学习站
+
+[HBEU-OSC-CTF](https://github.com/qiuxingya/HBEU-OSC-CTF) 是湖北工程学院开放原子社团网络安全方向的开源学习平台（基于 [Hello-CTF](https://github.com/ProbiusOfficial/Hello-CTF) 二次创作并持续维护），帮助初学者系统入门 CTF 与常见安全技术：
+
+- **全方向教程体系**：覆盖 MISC、Web、Crypto、Reverse、Pwn、AWD、AI 与区块链安全等方向，配套环境配置与工具导航
+- **比赛 WP 专栏**：收录社团成员参赛题解，提供统一投稿模板与自动索引，支持通过 PR 共建
+- **内置 AI 助教（BYOK）**：全站集成纯前端悬浮窗助教，支持直答 / 互动教学双模式、划词提问、站内知识点联动与学习笔记 PDF 导出
+- **开源共建**：基于 MkDocs Material 构建，欢迎提交 PR 补充教程或分享比赛 Writeup
+
+<div align="center">
+
+<img src="./assets/ctf-home.png" alt="HBEU-OSC-CTF 首页预览" style="width:85%">
+<br>
+<sub>HBEU-OSC-CTF 站点首页</sub>
+
+<br><br>
+
+<img src="./assets/ctf-docs.png" alt="HBEU-OSC-CTF 文档目录总览" style="width:85%">
+<br>
+<sub>HBEU-OSC-CTF 文档目录总览</sub>
+
+</div>
+
 ## First-Good-Issue项目
 | 项目 | 说明 | 状态 |
 | :--- | :--- | :--- |
@@ -67,8 +96,6 @@
 
 </div>
 
-
-<!-- 项目展示（表格） -->
 
 ## 加入我们
 湖北工程学院开放原子社团在每年的开学季都会招新，旨在吸纳更多感兴趣的同学加入我们的开源社区。如果你对开源文化感兴趣，想要学习和实践开源技术，欢迎联系我们！
