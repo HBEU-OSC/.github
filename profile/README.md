@@ -53,11 +53,11 @@
 
 | 项目 | 简介 | 在线访问 | 状态 |
 | :--- | :--- | :--- | :--- |
-| [HBEU-OSC-CTF](https://github.com/qiuxingya/HBEU-OSC-CTF) | 面向社团成员与网安新手的开源 CTF 学习与实战教程站 | [在线阅读](https://hbeu-osc.github.io/HBEU-OSC-CTF/) | 🟢 持续维护中 |
+| [HBEU-OSC-CTF](https://github.com/HBEU-OSC/HBEU-OSC-CTF) | 面向社团成员与网安新手的开源 CTF 学习与实战教程站 | [在线阅读](https://hbeu-osc.github.io/HBEU-OSC-CTF/) | 🟢 持续维护中 |
 
 ### 🛡️ HBEU-OSC-CTF 网络安全学习站
 
-[HBEU-OSC-CTF](https://github.com/qiuxingya/HBEU-OSC-CTF) 是湖北工程学院开放原子社团网络安全方向的开源学习平台（基于 [Hello-CTF](https://github.com/ProbiusOfficial/Hello-CTF) 二次创作并持续维护），帮助初学者系统入门 CTF 与常见安全技术：
+[HBEU-OSC-CTF](https://github.com/HBEU-OSC/HBEU-OSC-CTF) 是湖北工程学院开放原子社团网络安全方向的开源学习平台（基于 [Hello-CTF](https://github.com/ProbiusOfficial/Hello-CTF) 二次创作并持续维护），帮助初学者系统入门 CTF 与常见安全技术：
 
 - **全方向教程体系**：覆盖 MISC、Web、Crypto、Reverse、Pwn、AWD、AI 与区块链安全等方向，配套环境配置与工具导航
 - **比赛 WP 专栏**：收录社团成员参赛题解，提供统一投稿模板与自动索引，支持通过 PR 共建
